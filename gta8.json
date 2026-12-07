@@ -1,0 +1,16 @@
+[
+  {
+    "datetime": 1796620963,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261207-UNOFFICIAL-gta8.zip",
+        "sha256": "646bdd8b9fdd564153920a7079f5ecbf99e55ead8d8a00911f90376ad9f50e9c",
+        "size": 1599039371,
+        "os_sdk_level": 37,
+        "url": "https://github.com/ismail-demirbas/android_device_samsung_gta8common/releases/download/ota-linegeos24-20261207/lineage-24.0-20261207-UNOFFICIAL-gta8.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "24.0"
+  }
+]
